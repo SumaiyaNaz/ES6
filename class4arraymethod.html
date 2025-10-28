@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 4 Array Method</title>
+</head>
+<body>
+    <h1>Class 4 Array Method</h1>
+    <script>
+
+        console.log('Sort');
+
+        //Sort method arrange array
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        //The sorting with JavaScript's sort() is different from languages like C++ , Java and Python. It compares array elements alphabetically as strings rather than numbers. This causes elements to be sorted based on character Unicode values instead of numerical order.
+
+        let arr1 = [10,25,34,5]
+        let result1 = arr1.sort();
+        console.log(result1)
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        //To sort the numeric array propery we have to pass a comparator function.
+
+        const arr2 = [ 10, 20, 25, 100 , 40]
+        console.log(arr2.sort((a,b) => a - b))
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        //change the comparator function to sort the array in descending order.
+
+        const arr3 = [ 10, 20, 25, 100 , 40]
+        console.log(arr3.sort((a,b) => b - a))
+
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        //JS sort() method is used to rearrange the array elements alphabetically in ascending order. It updates the given array and does not return anything.
+
+        let arr = ["HTML", "CSS", "JS"];
+        console.log(arr.sort());
+
+        console.log('Reverse');
+
+        //Reverse method arrange array in reverse
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        //The JavaScript Array reverse() method reverses the order of the elements in an array in place. The first array element becomes the last, and the last element becomes the first, and so on.
+        //It modifies the original array and returns a reference to the reversed array. We can also use the Array.toReversed() which returns the new array with the elements in the reverse order.
+
+        let ar1 = [10,25,34,5]
+        let res1 = ar1.reverse();
+        console.log(res1)
+
+        console.log('Concat');
+
+        //The contact() method concatenates (joins) two or more arrays. It creates a new array after combining the existing arrays.
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        const array1 = [1, 2, 3];
+        const array2 = [4, 5, 6];
+        const mergedArray = array1.concat( array2 );
+        console.log(mergedArray);
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 Rest Parameter</title>
+</head>
+<body>
+    <h1>Class 2 Rest Parameter</h1>
+    <script>
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        //this is simple parameter example where we are calling each arguemennt one by one
+        function info(a,b,c){
+            console.log(a,b,c);
+        }
+        info('Sumaiya',21,'Student')
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        //instead of bove we can use rest parameter to call every arguement using single paramter
+        //... use for rest parameter which store all values in an array
+        //... then we can use any name here i used rest but it can be a , b , c , etc
+        function info1(...rest){
+            console.log(rest);
+        }
+        info1('Sumaiya',21,'Student')
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        function info2(name ,...remaining){
+            console.log(name);    //store name Sumaiya
+            console.log(remaining);  //srore remaing arguments
+        }
+        info2('Sumaiya',21,'Student')
+
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        // function info2( ...remaining , name){    //rest parameter should be the last parameter in function other wise it gives error
+        //     console.log(name);    
+        //     console.log(remaining);  
+        // }
+        // info2('Sumaiya',21,'Student')
+    </script>
+</body>
+</html>

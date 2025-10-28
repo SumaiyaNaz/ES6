@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 Destructuring</title>
+</head>
+<body>
+    <h1>Class 2 Destructuring</h1>
+    <script>
+        //Destructuring make new structure to mak our code cean and concise
+        //destructuring in objects
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let obj1 = {
+            name : 'Sumaiya' ,
+            rollNo : 121 ,
+            inst : 'SMIT'
+        }
+        console.log(obj1.name);
+        console.log(obj1.rollNo);
+        console.log(obj1.inst);
+        
+        //instead of above calling property name again and again with object name we can do Destructuring
+        //now we can call the property without object name
+        //let {name , rollNo , inst} = obj1 ;       means obj1 ko left side par save kar do like let num = 10 ; means 10 ko num mein ave kar do
+        //destructuring use in objects and array 
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        let {name , rollNo , inst} = obj1 ;      // object and identifier should be same as in the objects otherwise it gives undefined if we change identifier and give error not defined if we change object name
+        console.log(name);
+        console.log(rollNo);
+        console.log(inst);
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        //object in object
+        let obj2 = {
+            name1 : 'Sumaiya' ,
+            rollNo1 : 121 ,
+            inst1 : 'SMIT',
+            info : {
+                address : 'Baldia town'
+            }
+        }
+        let {name1 , rollNo1 , inst1 , info} = obj2;
+        console.log(info);      //give info object
+
+        let {address} = obj2.info;       // let {address} = info;    can be this as we have done destructuring with info
+        console.log(address);
+        
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        const products = {
+            id : 1 ,
+            nameOfProduct : 'Laptop' ,
+            price : 50000
+        }
+        const {id , ...details} = products ;  //... spread operator will make the new refrence of all elements of objects and keep them in a new object
+                                              //this example is combination of spread operator and destructuring
+        console.log(products);
+        console.log(id);
+        console.log(details);
+        
+        console.log('Example 5');
+        document.write('Example 5 <br>');   
+        
+        function getInfo({username , email}){
+            console.log(`Username : ${username} and email : ${email}`)
+        }
+        const userData = {
+            username : 'Sumiaya naz' ,
+            email : 'sumaiya@gmail.com' ,
+            number : '03152102345'
+        }
+        //const {username , email , number} = userData    this destructuring is done in the parameter of function
+        //if we write userData.username in function parameter it will give error as we have to pass variable not object
+        getInfo(userData)
+
+        //destructuring in array
+
+        console.log('Example 6');
+        document.write('Example 6 <br>');
+
+        let array1 = ['Kulsoom ' , 25 , true];
+        console.log(array1);
+        console.log(array1[0]);
+        console.log(array1[1]);
+        console.log(array1[2]);
+        
+        //instaed of this using index number again and again we also use destructuring in array as we use it for objects
+        //name can be any but it should be done in sequence
+        let [a , b , c , d] = array1
+        console.log(d);      //same as in array we dont have any value on index it gives undefined here it also do the same
+        console.log(a , b , c , d);
+        
+        
+        
+    </script>
+</body>
+</html>

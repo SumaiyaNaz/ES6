@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 1 Scooping</title>
+</head>
+<body>
+    <h1>Class 1 Scooping</h1>
+    <img src="var-let-const.png" alt="Difference table of var , let , const" height="500" width="450">
+    <br>
+
+    <script>
+        //ES ecma script organization
+        //ES-6 updated version of js
+
+        //var has global and functional scope
+        //can have same variable name 
+        //var can reinitialize
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+        
+        var fullName = 'Sana';
+        console.log(fullName)
+        document.write(fullName , '<br>')
+
+        //var has global scope means we can have multiple variables of same name and can reinitialize and can be redeclare
+        //var has problem as we can have same variable name that can be problamatic
+        //so instead of var we use let
+
+        var fullName = 'Naz';
+        console.log(fullName)
+        document.write(fullName)
+
+        //let has block and functional scope
+        //cant have same variable name 
+        //let can reinitialize
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+        
+        let fullName1 = 'Sumaiya';
+        console.log(fullName1)
+        document.write(fullName1 , '<br>')
+
+        //let fullName1 it show error as we cant have same name with let
+        //show error that can't redeclare
+
+        //const has block scope and functional scope it is same as let only difference is that we can not reinitialize or reassign the const variable
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+        
+        const fullName2 = 'Sumaiya Naz';
+        console.log(fullName2)
+        document.write(fullName2 , '<br>')
+
+        //const fullName2 = 'Sumaiya'; show error as we can not reassign const variable as const means constant and constant can not change
+        //show error assignemnt to constant variable
+
+        //let and var can be reassign
+        //const can not be reassign
+
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        if(true){
+            console.log('True');
+            var num = 5 ;
+        }
+        console.log(num);       //show 5 as var has global scope
+
+
+        console.log('Example 5');
+        document.write('Example 5 <br>');
+
+        if(true){
+            console.log('True');
+            let num1 = 5 ;
+        }
+        //console.log(num1);       //show error that num1 is not defined as let has block scope
+                        //show same error for const
+                                 //show error that num1 is not defined as const has block scope
+        
+        console.log('Example 6');
+        document.write('Example 6 <br>');
+
+        let num2 = 9 ;
+        function name() {
+            console.log(num2);      //let has global scope if its not in {} and outside the function
+        }
+        name();
+
+        //let , var , const all have global scope if created outside the function
+
+        //const num ; show error as constant value can not be empty
+        //const can't reassign , can't redeclare , can't be empty
+
+        console.log('Example 7');
+        document.write('Example 7 <br>');
+
+        let num3 ;
+        console.log(num3)      //show undefined as we did not initialize value
+
+        console.log('Example 8');
+        document.write('Example 8 <br>');
+
+        //Tmplate literal
+        console.log('Sumaiya ' + 'Naz');
+        //instead of above we can write that
+        console.log(`Sumaiya Naz`);
+        
+        console.log('Example 9');
+        document.write('Example 9 <br>');
+
+        let myName = 'Sumaiya Naz'
+        console.log(`My name is ${myName}`);
+        document.write(`My name is ${myName}`);
+
+        //(`My name is ${myName}`); there should be no space between variable name and $ otherwise it take it as a text
+
+        console.log('Example 9');
+        document.write('Example 9 <br>');
+
+        let myName1 = 'Sumaiya Naz'
+        console.log(`My name is $ {myName1}`);
+        document.write(`My name is $ {myName1}`);
+
+        console.log('Example 10');
+        document.write('Example 10 <br>');
+
+        let number = 1 
+        {
+            function myscoope(){
+                console.log(number);       // 1 as number is created outside the block so it is acccessible everywhere
+                const myNumber = 15 ;      
+            }
+        }
+        myscoope();
+        console.log(myNumber);             // error not defined as myNumber is created inside the block so it not not accessible outside the block
+    </script>
+</body>
+</html>

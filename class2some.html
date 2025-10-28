@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 Some</title>
+</head>
+<body>
+    <h1>Class 2 Some</h1>
+    <script>
+        //Some method har element par condition check karta hy agar eik bhi true hy to return true otherwise give false
+        //Jahah condition true hoi loop stop ho jy ga
+        //check each elemnet untill the condition become true
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let arr = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check = arr.some(function(v,i){
+            console.log(v,i);    
+            return v == 'Sumaiya'   //condition 
+        })
+        console.log(check);       //return true and stop loop
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        let arr1 = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check1 = arr1.some(function(v,i){
+            console.log(v,i);    
+            return v == 'Shanza'   //condition 
+        })
+        console.log(check1);       //return true
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let arr2 = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check2 = arr2.some(function(v,i){
+            console.log(v,i);    
+            return v == 'Ayesha'   //condition 
+        })
+        console.log(check2);       //return false
+    </script>
+</body>
+</html>

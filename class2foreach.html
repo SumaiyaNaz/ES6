@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 For Each</title>
+</head>
+<body>
+    <h1>Class 2 For Each</h1>
+    <script>
+        //All array methods with call back functions are higher order functions or higher order methods which take another function as parameter or return another function as a value
+        //Any method with call back function are higher order functions or higher order methods
+        //Call back function means one function inside another function
+        //means function ky andr eik or function
+
+        //for each a method of array
+        //.forEach use as a for loop to iterate array
+        //.forEach only iterates loop and return undefined
+        //take two parameter one anonymous function as a call back and in which there are two parameters value and index
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let arr = ['Sumaiya ' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        arr.forEach(function(v,i){
+            console.log(v);     //first parameter v gives values
+            console.log(i);     //second parameter i gives index number 
+        })
+
+        //.forEach method returns undefined
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        let arr1 = ['Sumaiya ' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let returOfForEach = arr1.forEach(function(v,i){
+            console.log(v,i);
+        })
+        console.log(returOfForEach);
+        
+    </script>
+</body>
+</html>

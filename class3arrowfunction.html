@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 3 Arrow Function</title>
+</head>
+<body>
+    <h1>Class 3 Arrow Function</h1>
+    <script>
+        //Arrow Function which is always make by function expression means function will have no name and will store in a variable and we can call it by variable name
+        //Arrow Function also known as fat arrow function () this is called fat
+        //Arrow Function is same as function but with same advancement
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let fun1 = () => {
+            console.log('Arrow function which have no name and no parameters');
+        }
+        fun1();
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        let fun2 = (a,b) => {
+            console.log('Arrow function which have no name and passing two parameters which are ' + a + ' ' + b);
+        }
+        fun2('Sumaiya' , 'Naz');
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        let fun3 = a => {
+            console.log(`If we are passing only one parameter then dont use () it and parameter is ${a}`);
+        }
+        fun3('Sumaiya')
+
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        let fun4 = a => {
+            console.log(`If we are passing only one parameter then dont use () and also dont need to use {} it and parameter is ${a}`);
+        }
+        fun4('Sumaiya')
+
+        console.log('Example 5');
+        document.write('Example 5 <br>');
+
+        //If we want to return anything dont need to use return keyword
+        //If we want to return anything in one line function then it will be return after arrow
+
+        let fun5 = a => a ;
+        console.log(fun5('Sumaiya Naz'));
+
+        console.log('Example 6');
+        document.write('Example 6 <br>');
+
+        let fun6 = a => a - 888 ;
+        console.log(fun6(7888));
+
+        console.log('Example 7');
+        document.write('Example 7 <br>');
+
+        //console.log(fun7(7888));  //Temporary dead zone means calling function before decleration and function is also created with let
+        //let fun7 = a => a - 888 ;  //arrow function can not access before initializtion as its not hoisted
+        
+        console.log('Example 8');
+        document.write('Example 8 <br>');
+
+        let fun8 = () => 100 ;
+        console.log(`${fun8()} if we are not paaing any paramter in arrow function then we should use () its mandatory`)
+
+        console.log('Example 9');
+        document.write('Example 9 <br>');
+
+        //if we are not not using one line return or one line arrow function then we have to use return keyword
+
+        let fun9 = a => {
+            console.log('Hi ' + a);
+            return 100 * 5 ;  
+        }
+        console.log(fun9('Sumaiya'))
+
+        console.log('Example 10');
+        document.write('Example 10 <br>');
+
+        //arguement keyword is not used in arrow function
+
+        let fun10 = a => {
+            console.log('Hi ' + a);
+            //console.log(arguments)
+            return 100 * 5 ;  
+        }
+        console.log(fun10('Sumaiya'))
+
+        console.log('Example 11');
+        document.write('Example 11 <br>');
+
+        let number = [1,2,3];
+        let arr = number.forEach ((v,i) => {
+            console.log(`Value : ${v} Index : ${i}`)
+        })
+        console.log(arr)
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 Map</title>
+</head>
+<body>
+    <h1>Class 2 Map</h1>
+    <script>
+        //Map same as for each runs loop 
+        //it make a new refrence with some return values
+        //it returns value in a new array and if we dont return any value it gives undefined
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let arr = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check = arr.map(function(v,i){
+            console.log(v,i);    
+            return v == 'Sumaiya'   //condition 
+        })
+        console.log(check);       //return result of condition on every elemnt in a new array
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        let arr1 = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check1 = arr1.map(function(v,i){
+            console.log(v,i);    
+        })
+        console.log(check1);       //return undefined in a new array as we dont check condition
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        let arr2 = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check2 = arr2.map(function(v,i){
+            console.log(v,i);    
+            return v
+        })
+        console.log(check2);
+
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        let arr3 = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check3 = arr3.map(function(v,i){
+            console.log(v,i);    
+            return v+' '+i
+        })
+        console.log(check3);
+    </script>
+</body>
+</html>

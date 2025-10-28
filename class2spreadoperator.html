@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 Spread Operator</title>
+</head>
+<body>
+    <h1>Class 2 Spread Operator</h1>
+    <script>
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        //Array is non primitive so it is save by refrence / address
+
+        let myArray = [26 , 95 ,75 , 45];       //actual array
+        let copyArray = myArray ;               //copy of array by refrence so both have same address means change in copy array will change the actual array
+        console.log(myArray);
+        console.log(copyArray);
+        
+        copyArray[0] = 1 ;
+        console.log(myArray);
+        console.log(copyArray);
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        //So instead of changing actual array we use spread operator which make the new refrence / address of array and now changing the copy array will not affect the actual array as both have different address
+        //Spread operator is ... use to make new reference
+        //its iteerable can use in string , array , objects
+        //... use to merge array
+        //let newArrayCopy = [newArray]; means array ky andar eik or array rak dia [[20 , 90 ,70 , 40]] but we dont do this
+
+        //spread operator in array
+
+        let newArray = [20 , 90 ,70 , 40];       //actual array
+        let newArrayCopy = [...newArray];        //array copy but with a new reference // its like [20 , 90 ,70 , 40]; pora array new address par save ho gya
+        console.log(newArray);
+        console.log(newArrayCopy);
+
+        newArrayCopy[0] = 10 ;      //now change in copy will not affect actual array  
+        console.log(newArray);
+        console.log(newArrayCopy);
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+           
+        //... use to merge array
+
+        let array1 = [1, 2 , 3 , 4]
+        let array2 = ['Sumaiya' , ' Souda ' , ' Zainab']
+        let array3 = [...array1 , ...array2]
+        console.log(array1);
+        console.log(array2);
+        console.log(array3);
+        
+        //spread operator in objects
+
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        let obj1 = {
+            name : 'Sumaiya' ,
+            rollNo : 121
+        }                               //actual object
+        let copy1 = obj1;               //Copy of object but have same address so change in one will affect both as object is non primitive and save copy by reference
+        console.log(obj1);       
+        console.log(copy1);
+        
+        copy1.name = 'Sumaiya Naz'
+        console.log(obj1);       
+        console.log(copy1);
+
+        //instead of this we use spread operator
+
+        console.log('Example 5');
+        document.write('Example 5 <br>');
+
+        let obj2 = {
+            name : 'Sumaiya' ,
+            rollNo : 121
+        }                               //actual object
+        let copy2 = {...obj2};               //Copy of object but have different address so change in one will not affect both
+        console.log(obj2);       
+        console.log(copy2);
+        
+        copy2.name = 'Sumaiya Naz'
+        console.log(obj2);       
+        console.log(copy2);
+
+        console.log('Example 6');
+        document.write('Example 6 <br>');
+
+        let obj3 = {
+            name : 'Kousar',
+            rollNo : 155
+        }
+        let obj4 = {
+            name : 'Nabeela',
+            rollNo : 150
+        }
+        let copy3 = {...obj3 , ...obj4};   //if we want to merge objects then identifiers should be unique otherwise it will overwrite
+        console.log(obj3);
+        console.log(obj4);
+        console.log(copy3);
+        
+        console.log('Example 7');
+        document.write('Example 7 <br>');
+
+        let obj5 = {
+            name1 : 'Kousar',
+            rollNo1 : 155
+        }
+        let obj6 = {
+            name2 : 'Nabeela',
+            rollNo2 : 150
+        }
+        let copy4 = {...obj5 , ...obj6};   
+        console.log(obj5);
+        console.log(obj6);
+        console.log(copy4);
+        
+    </script>
+</body>
+</html>

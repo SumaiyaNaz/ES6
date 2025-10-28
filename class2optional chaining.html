@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 Optional Chaining</title>
+</head>
+<body>
+    <h1>Class 2 Optional Chaining</h1>
+    <script>
+        //It use in API calling where we dont know property name that can give error so instead of getting error we use a ? before . like obj.property?.phone so it check if property exists r not if not it gives undefined not error
+        //it gives undefined and runs all code but if we dont use it then we get error and all code will be stop
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let obj = {
+            name : 'Sumaiya',
+            age : 21 ,
+            address : {
+                city : 'Karachi'
+            }
+        }
+        console.log(obj.address?.city);    //means agar address hy to us mein sy city do
+        console.log(obj.address?.area);    //means agar address hy to us mein sy area do
+        //console.log(obj.location.area);    //error as we dont have locaion and stop all code 
+        console.log(obj.location?.area);   //gives undefined as we use optional chaining
+        console.log(obj.name);
+        
+        
+    </script>
+</body>
+</html>

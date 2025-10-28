@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 3 Reduce Method</title>
+</head>
+<body>
+    <h1>Class 3 Reduce Method</h1>
+    <script>
+        //Reduce method perform some operation and reduce the array into a single value
+        //Reurn only a single value
+        //Take all values one by one and return a single value
+        //It take two paramters which are accuumulator (previous value) and current value and third is optional in which we give the initial index from where it starts
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        const arr1 = [1,2,3,4,5];
+        const sum = arr1.reduce((acc , curr) => {
+            console.log(acc , curr)
+                        // 0    1  = 1
+                        // 1    2  = 3
+                        // 3    3  = 6
+                        // 6    4  = 10
+                        // 10   5  = 15
+            return acc + curr
+        } , 0)
+        console.log(sum);
+        
+        //1. accumulator is innitial value / starting value
+        //2. current value
+        //3. index / initial value its optional value it is first value use as accumulator
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        const arr2 = [4,2,3,4];
+        const sum2 = arr2.reduce((arr , curr) => {
+            console.log(arr , curr);
+            return arr + curr
+                        // 0    4  = 4
+                        // 4    2  = 6
+                        // 6    3  = 9
+                        // 9    4  = 13
+        },0)
+        console.log(sum2);
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        const arr3 = [4,2,3,4];
+        const sum3 = arr3.reduce((arr , curr) => {
+            console.log(arr , curr);
+            return arr + curr
+                        // 4    4  = 8
+                        // 8    2  = 10
+                        // 10   3  = 13
+                        // 13   4  = 17
+        },4)      //now starting value is 4
+        console.log(sum3);
+
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        const arr4 = [4,2,3,4];
+        const sum4 = arr4.reduce((arr , curr) => arr + curr , 1)
+                        //now starting value is 1
+                        // 1    4  = 5
+                        // 5    2  = 7
+                        // 7    3  = 10
+                        // 10   4  = 14
+        console.log(sum4);
+    </script>
+</body>
+</html>

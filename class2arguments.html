@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 Arguments</title>
+</head>
+<body>
+    <h1>Class 2 Arguments</h1>
+    <script>
+        //Argumnets is a key word that gives all arguments in array form
+        //Arguments use to tell number of arguments pass to function
+        //Arguments is some how same as rest parameter only difference is that arguments give answer in array but rest parameter dont do this
+
+        //Default parameter set a default value which uses when user dont give data
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        function info(name , ...remaning) {
+            console.log(name);
+            console.log(remaning);
+            console.log(arguments);
+        }
+        info('Sumiaya Naz' , 21 , 'Mern Stack developer')
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        //Gives all arguments pass to function
+        function info1() {
+            console.log(arguments);
+            console.log(arguments.length);    //gives no of elements in array its 3
+        }
+        info1('Sumiaya Naz' , 21 , 'Mern Stack developer')
+    </script>
+</body>
+</html>

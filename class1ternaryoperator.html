@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 1 Ternary operator</title>
+</head>
+<body>
+    <h1>Class 1 Ternary operator</h1>
+    <script>
+        if(true){
+            console.log('Hi');
+        }
+        else{
+            console.log('Hello');
+        }
+        //Instead of above we can use ternary operator
+        //Ternary operator only use for if and else can't use for else if
+        //syntax
+        //keyword var/let  varaible name  =   condition ?  true block (if block)  : false block (else block)
+
+        var name = true ? 'hi' : 'hello'
+        console.log(name);
+        
+        let userInput = +prompt('Guess a number between 1 to 6 :');
+        let guess = Math.ceil(Math.random()*6);
+
+        console.log(`User guess ${userInput}`);
+        console.log(`My guess ${guess}`);
+        
+        var check = userInput==guess ? 'You won' : 'Try again'
+        console.log(check);
+        
+    </script>
+</body>
+</html>

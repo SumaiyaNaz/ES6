@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 3 Find</title>
+</head>
+<body>
+    <h1>Class 3 Find</h1>
+    <script>
+        //Find is like or operator
+        //Return first value if true otherwise undefined
+        //use to find something
+        //Give only first value if true and stop
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let arr = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check = arr.find(function(v,i){
+            console.log(v,i);    
+            return v == 'Sumaiya Naz'   //give undefined if false
+        })
+        console.log(check);
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        let arr1 = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check1 = arr1.find(function(v,i){
+            console.log(v,i);    
+            return v == 'Zainab'   //give value as it become true
+        })
+        console.log(check1);
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        let num1 = [1,2,3,4,5]
+        let result1 = num1.find(function(num1){   
+            return num1 % 2 == 0    //give undefined if false
+        })
+        console.log('First even number : ' +result1);
+    </script>
+</body>
+</html>

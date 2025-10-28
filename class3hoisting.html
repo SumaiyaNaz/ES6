@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 3 Hoisting</title>
+</head>
+<body>
+    <h1>Class 3 Hoisting</h1>
+    <script>
+        //Means declaration of variable , function , class
+        //Its a concept in js
+        //Its a conceptual method
+        //It happen before the code execute
+        //Only done with var
+        //When we create a variable with var the on refresh the page all the declaration of variable will kept in the top of code
+        //means variables ki declaration code mein sab sy top par chali jati hy
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        //like the code on refresh will be like this
+        //var name ;    variable declaration        on the top
+        console.log(name);       //Gives value of name because of hoisting
+        var name = 'Sumaiya'
+        //name = 'Sumaiya'    varible initialization
+
+        //With let it give undefined as hoisting done only with var
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        // console.log(myName);       //Gives error as let and const are not hoisted suach error is known as temporary dead zone
+        // let myName = 'Sumaiya'
+
+        /* Temporary Dead Zone (TDZ) refers to the period between when a variable is hoisted into scope and when it is actually initialized. During this time, accessing the variable will throw a ReferenceError. 
+        TDZ exists only for let and const.
+        Variables are hoisted but remain uninitialized until the declaration is reached.
+        Accessing them before initialization → ReferenceError. */
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        console.log(myName)      //gives undefined as we did not initialize myName
+        var myName ;             
+
+        //function hoisting
+        //means the declaration of the function will go on the top in code 
+        //any function which is created by keyword function will be hoisted
+
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        greet();   //calling function before its decleration
+        //function declaration
+        function greet() {
+            let user = prompt("Enter your name :")
+            console.log(`Hi ${user}`)
+        } 
+
+    </script>
+</body>
+</html>

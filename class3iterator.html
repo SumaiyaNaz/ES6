@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 3 Iterator</title>
+</head>
+<body>
+    <h1>Class 3 Iterator</h1>
+    <script>
+        //Iterator is a method of array which runs loop and give value in object datatype
+        //Its an object which runs on array
+        //Works as pause or resume
+
+        //.next function use to print value
+        //.next gives two values one is value and other is status of loop is loop is completed true otherwise false
+        //when loop is completed value is undefined and status is true
+
+        //Symbol is default function of iterator
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let number = [1,2,3]
+        let cycle = number[Symbol.iterator]()      //Create iterator
+        console.log(cycle.next());                //gives value at index 0 in an object form and gives its status of loop false if loop is continue and true if it is completed
+        console.log(cycle.next());
+        console.log(cycle.next());
+        console.log(cycle.next());                //gives value undefined as we have only 3 elements in array and status true as loop is completed
+    </script>
+</body>
+</html>

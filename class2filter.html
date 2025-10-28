@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 2 Filter</title>
+</head>
+<body>
+    <h1>Class 2 Filter</h1>
+    <script>
+        //Filter use as for loop with condition
+        //Make copy of array with some filtered values
+        //IF we find value then its true so it give that value in a new array otherwise give empty array
+        //It use to find values and returns it in a new array
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let arr = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check = arr.filter(function(v,i){
+            console.log(v,i);    
+            return v == 'Sumaiya'   //condition 
+        })
+        console.log(check);       //return array with value Sumaiya as condition is true
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        let arr1 = ['Sumaiya' , 'Souda' , 'Zainab' , 'Shanza' , 'Maryam' , 'Umama']
+        let check1 = arr1.filter(function(v,i){
+            console.log(v,i);    
+            return v == 'Sumaiya' && v == 'Sumaiya Naz'  //condition 
+        })
+        console.log(check1);       //return empty array as condition is false
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 3 Every</title>
+</head>
+<body>
+    <h1>Class 3 Every</h1>
+    <script>
+        //Same as and operator give false if any value is false
+        //gives boolean value either true or false
+
+        console.log('Example 1');
+        document.write('Example 1 <br>');
+
+        let num1 = [1,2,3,4,5]
+        let result1 = num1.every(function(num1){   
+            return num1 % 2 == 0    //give false as all are not even
+        })
+        console.log('All even numbers : ' +result1);
+
+        console.log('Example 2');
+        document.write('Example 2 <br>');
+
+        let num2 = [1,2,3,4,5]
+        let result2 = num2.every(function(num2){   
+            return num2 > 0   //give true as all are positive
+        })
+        console.log('All positive numbers : ' +result2);
+
+        //Some                                       //Every
+        //True if one element is true else false     //True if all elements are true else false
+        //Iteration stop if true like OR operator    //Iteration stop if false like AND operator
+
+        console.log('Example 3');
+        document.write('Example 3 <br>');
+
+        let dataOfClass = [
+            {name : 'Sumaiya' , isPresent : true},
+            {name : 'Souda' , isPresent : true},
+            {name : 'Shanza' , isPresent : true},
+            {name : 'Maryam' , isPresent : true},
+            {name : 'Zohra' , isPresent : true},
+        ]
+        let check = dataOfClass.every(function(v,i){
+            console.log(v);
+            return v.isPresent == true ;
+        })
+        console.log('All students are present'+check);           //gives true if all students are present
+        
+        console.log('Example 4');
+        document.write('Example 4 <br>');
+
+        let dataOfClass1 = [
+            {name : 'Sumaiya' , isPresent : true},
+            {name : 'Souda' , isPresent : true},
+            {name : 'Shanza' , isPresent : false},
+            {name : 'Maryam' , isPresent : true},
+            {name : 'Zohra' , isPresent : true},
+        ]
+        let check1 = dataOfClass1.every(function(v,i){
+            console.log(v);
+            return v.isPresent == true ;
+        })
+        console.log('All students are present '+check1);           //gives false if all students are not present and stop loop
+
+
+    </script>
+</body>
+</html>
